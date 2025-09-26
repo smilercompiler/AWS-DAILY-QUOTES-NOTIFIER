@@ -1,0 +1,1 @@
+{"errorMessage": "cannot access local variable 'selected_quote' where it is not associated with a value", "errorType": "UnboundLocalError", "requestId": "9841d05b-97f8-48ea-ad80-128231e90e61", "stackTrace": ["  File \"/var/task/daily_quote_notifier.py\", line 108, in lambda_handler\n    Message=selected_quote,\n"]}
